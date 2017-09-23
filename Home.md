@@ -1,0 +1,1 @@
+Get Sdk Levels of Android libraries as a shield to use as a badge.
